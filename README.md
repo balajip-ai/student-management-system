@@ -21,3 +21,11 @@ python main.py
 ## Author
 
 Balaji
+
+# Student Management System (Version 2)
+## Features
+
+- Add Student
+- View Students
+- Search Student
+- Exit Program
