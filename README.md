@@ -1,19 +1,47 @@
-# Student Management System
+# Student Management System (Version 1)
+
+A simple Student Management System built using Python.
 
 ## Features
 
 - Add Student
 - View Students
-- Search Student
-- Update Student
-- Delete Student
-- Save Students to File
-- Auto Load Students from File
+- Exit Program
 
 ## Technologies Used
 
 - Python 3
 
-## Version
+## How to Run
 
-Current Version: 3.0
+```bash
+python main.py
+```
+
+## Author
+
+Balaji
+
+# Student Management System (Version 2)
+
+A simple Student Management System built using Python.
+
+Features:
+✔ Add Student
+✔ View Students
+✔ Search Student
+✔ Exit
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python main.py
+```
+
+## Author
+
+Balaji
